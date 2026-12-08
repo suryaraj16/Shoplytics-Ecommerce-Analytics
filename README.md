@@ -82,6 +82,20 @@ To develop practical data analytics skills by transforming raw business data int
 
 **Developed as a Data Analytics Portfolio Project.**
 
+## Dashboard Preview
+
+### Executive Overview
+![Executive Overview](Executive-Overview.png)
+
+### Sales & Customer Intelligence
+![Sales Analysis](Sales-Customer-Intelligence.png)
+
+### Operational Analytics
+![Operational Analytics](Operational-Analytics.png)
+
+### Geographic & Business Intelligence
+![Geographic Analysis](Geographic-Business-Intelligence.png)
+
 ## Project Dashboard
 
 [Download Power BI Dashboard (.pbix)](https://drive.google.com/file/d/1idRGVSPqU4ESL_7FlMkzLC8xkrjskJ-H/view?usp=sharing)
