@@ -81,3 +81,7 @@ To develop practical data analytics skills by transforming raw business data int
 ---
 
 **Developed as a Data Analytics Portfolio Project.**
+
+## Project Dashboard
+
+[Download Power BI Dashboard (.pbix)](https://drive.google.com/file/d/1idRGVSPqU4ESL_7FlMkzLC8xkrjskJ-H/view?usp=sharing)
